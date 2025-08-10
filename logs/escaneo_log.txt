@@ -1,0 +1,28 @@
+{
+    "127.0.0.1": {
+        "hostname": "localhost",
+        "estado": "up",
+        "puertos": {
+            "135": {
+                "servicio": "msrpc",
+                "versi\u00f3n": ""
+            },
+            "445": {
+                "servicio": "microsoft-ds",
+                "versi\u00f3n": ""
+            },
+            "3000": {
+                "servicio": "ppp",
+                "versi\u00f3n": ""
+            },
+            "3306": {
+                "servicio": "mysql",
+                "versi\u00f3n": "8.0.36"
+            },
+            "5357": {
+                "servicio": "http",
+                "versi\u00f3n": "2.0"
+            }
+        }
+    }
+}
